@@ -1,7 +1,6 @@
 User-Agent: *
 Allow: /
 Disallow: /face-rating
-Disallow: /r
 Disallow: /admin
 Disallow: /dashboard
 Disallow: /credits
